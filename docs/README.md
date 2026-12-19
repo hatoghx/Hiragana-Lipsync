@@ -2,6 +2,8 @@
 
 [English](README.md) | [日本語](README_ja.md) | [中文](README_zh.md)
 
+v2: https://payhip.com/b/bRBXL
+
 Hiragana LipSync is a Windows desktop application that analyses Japanese speech and generates lip-sync animation files for MMD and VRM workflows. It accepts WAV or MP3 audio, detects Japanese phonemes with an ONNX model, and converts them into mouth-shape keyframes.
 
 <img src="Hiragana-LipSync_en.png">
